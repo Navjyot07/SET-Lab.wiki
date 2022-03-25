@@ -1,5 +1,3 @@
-**About**
-* Navjyot Sakhalkar,
-* Sangli, 416416
-* 9577971711
-* navjyot.sakhalkar@walchandsangli.ac.in
+**About Us**                      **Contact Us**   
+* Navjyot Sakhalkar,              * 9577971711
+* Sangli, 416416                  * navjyot.sakhalkar@walchandsangli.ac.in 
